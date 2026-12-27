@@ -53,9 +53,17 @@
 						<li><a href="/mini-projects/theme-toggle/">Theme toggle</a></li>
 						<li><a href="/mini-projects/social-menu/">Social Menu</a></li>
 						<li><a href="/mini-projects/video-subtitles/">Video Subtitles</a></li>
+						<li><a href="/mini-projects/input-examples/">Input Example</a></li>
 					</ul>
 				</div>
 			</div>
 		</main>
+
+		<script>
+			const projects = document.querySelector(".project-list");
+			const items = Array.from(projects.querySelectorAll("li"));
+			items.sort((a, b) => a.textContent.localeCompare(b.textContent));
+			projects.append(...items);
+		</script>
 	</body>
 </html>
